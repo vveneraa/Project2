@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Project2/Project2.vbproj" Id="4ee6f2b3-0916-4dca-977c-0972b8c009aa">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>

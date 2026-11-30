@@ -1,0 +1,29 @@
+﻿Public Class frmMain
+    Private Sub btnCustomer_Click(sender As Object, e As EventArgs) Handles btnCustomer.Click
+
+        Dim frm As New frmCustomerSelect()
+        frm.ShowDialog()
+
+    End Sub
+
+    Private Sub btnPilots_Click(sender As Object, e As EventArgs) Handles btnPilots.Click
+
+        Dim frm As New frmPilotSelect()
+        frm.ShowDialog()
+
+    End Sub
+
+    Private Sub btnAttendants_Click(sender As Object, e As EventArgs) Handles btnAttendants.Click
+
+        Dim frm As New frmAttendantSelect()
+        frm.ShowDialog()
+
+    End Sub
+
+    Private Sub btnStatistics_Click(sender As Object, e As EventArgs) Handles btnStatistics.Click
+
+        Dim frm As New frmStatistics()
+        frm.ShowDialog()
+
+    End Sub
+End Class
