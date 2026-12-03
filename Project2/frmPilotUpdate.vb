@@ -11,7 +11,7 @@ Public Class frmPilotUpdate
 
     Private Sub frmPilotUpdate_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection("Data Source=..\..\..\flyme2themoon.db")
+        Using conn As New SQLiteConnection(connectionString)
 
             conn.Open()
 
@@ -79,7 +79,7 @@ Public Class frmPilotUpdate
 
         Try
 
-            Using conn As New SQLiteConnection("Data Source=..\..\..\flyme2themoon.db")
+            Using conn As New SQLiteConnection(connectionString)
 
                 conn.Open()
 

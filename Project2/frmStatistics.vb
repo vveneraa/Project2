@@ -3,7 +3,7 @@ Public Class frmStatistics
 
     Private Sub frmStatistics_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection("Data Source=..\..\..\flyme2themoon.db")
+        Using conn As New SQLiteConnection(connectionString)
 
             conn.Open()
 

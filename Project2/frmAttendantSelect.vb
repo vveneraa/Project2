@@ -8,7 +8,7 @@ Public Class frmAttendantSelect
 
     Private Sub LoadAttendants()
 
-        Using conn As New SQLiteConnection("Data Source=..\..\..\flyme2themoon.db")
+        Using conn As New SQLiteConnection(connectionString)
 
             conn.Open()
 

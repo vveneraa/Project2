@@ -3,7 +3,7 @@ Public Class frmCustomerAdd
 
     Private Sub frmCustomerAdd_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection("Data Source=..\..\..\flyme2themoon.db")
+        Using conn As New SQLiteConnection(connectionString)
 
             conn.Open()
 
@@ -44,7 +44,7 @@ Public Class frmCustomerAdd
 
         Try
 
-            Using conn As New SQLiteConnection("Data Source=..\..\..\flyme2themoon.db")
+            Using conn As New SQLiteConnection(connectionString)
 
                 conn.Open()
 

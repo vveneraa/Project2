@@ -8,7 +8,7 @@ Public Class frmPilotSelect
 
     Private Sub LoadPilots()
 
-        Using conn As New SQLiteConnection("Data Source=..\..\..\flyme2themoon.db")
+        Using conn As New SQLiteConnection(connectionString)
 
             conn.Open()
 
