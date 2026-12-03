@@ -26,4 +26,11 @@
         frm.ShowDialog()
 
     End Sub
+
+    Private Sub btnAdministration_Click(sender As Object, e As EventArgs) Handles btnAdministration.Click
+
+        Dim frm As New frmAdminMain()
+        frm.ShowDialog()
+
+    End Sub
 End Class
