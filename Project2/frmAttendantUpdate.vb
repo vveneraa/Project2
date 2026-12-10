@@ -11,11 +11,11 @@ Public Class frmAttendantUpdate
 
     Private Sub frmAttendantUpdate_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strQuery As String = "SELECT * FROM TAttendants WHERE intAttendantID = @id"
+
+
+        Dim strQuery As String = "SELECT * FROM TAttendants WHERE intAttendantID = @id"
 
             Using command As New SQLiteCommand(strQuery, conn)
 
@@ -42,7 +42,7 @@ Public Class frmAttendantUpdate
 
             End Using
 
-        End Using
+
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
@@ -60,11 +60,11 @@ Public Class frmAttendantUpdate
 
         Try
 
-            Using conn As New SQLiteConnection(connectionString)
 
-                conn.Open()
 
-                Dim strQuery As String = "UPDATE TAttendants SET " &
+
+
+            Dim strQuery As String = "UPDATE TAttendants SET " &
                     "strFirstName = @first, strLastName = @last, " &
                     "strEmployeeID = @employee, dtmDateOfHire = @hire, " &
                     "dtmDateOfTermination = @termination " &
@@ -83,7 +83,7 @@ Public Class frmAttendantUpdate
 
                 End Using
 
-            End Using
+
 
             MessageBox.Show("Attendant updated successfully!")
             Me.Close()

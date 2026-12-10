@@ -2,11 +2,11 @@
 Public Class frmAddPilotFlight
     Private Sub frmAddPilotFlight_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strPilotQuery As String = "SELECT intPilotID, strFirstName || ' ' || strLastName AS strFullName FROM TPilots"
+
+
+        Dim strPilotQuery As String = "SELECT intPilotID, strFirstName || ' ' || strLastName AS strFullName FROM TPilots"
 
             Using command As New SQLiteCommand(strPilotQuery, conn)
 
@@ -38,7 +38,7 @@ Public Class frmAddPilotFlight
 
             End Using
 
-        End Using
+
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
@@ -51,11 +51,11 @@ Public Class frmAddPilotFlight
 
         Try
 
-            Using conn As New SQLiteConnection(connectionString)
 
-                conn.Open()
 
-                Dim strQuery As String = "INSERT INTO TPilotFlights " &
+
+
+            Dim strQuery As String = "INSERT INTO TPilotFlights " &
                     "(intPilotID, intFlightID) VALUES (@pilot, @flight)"
 
                 Using command As New SQLiteCommand(strQuery, conn)
@@ -67,7 +67,7 @@ Public Class frmAddPilotFlight
 
                 End Using
 
-            End Using
+
 
             MessageBox.Show("Pilot added to flight successfully!")
             Me.Close()

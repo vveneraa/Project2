@@ -11,11 +11,11 @@ Public Class frmPilotUpdate
 
     Private Sub frmPilotUpdate_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strRoleQuery As String = "SELECT intPilotRoleID, strPilotRole FROM TPilotRoles"
+
+
+        Dim strRoleQuery As String = "SELECT intPilotRoleID, strPilotRole FROM TPilotRoles"
 
             Using command As New SQLiteCommand(strRoleQuery, conn)
 
@@ -59,7 +59,7 @@ Public Class frmPilotUpdate
 
             End Using
 
-        End Using
+
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
@@ -79,11 +79,11 @@ Public Class frmPilotUpdate
 
         Try
 
-            Using conn As New SQLiteConnection(connectionString)
 
-                conn.Open()
 
-                Dim strQuery As String = "UPDATE TPilots SET " &
+
+
+            Dim strQuery As String = "UPDATE TPilots SET " &
                     "strFirstName = @first, strLastName = @last, " &
                     "strEmployeeID = @employee, dtmDateOfHire = @hire, " &
                     "dtmDateOfTermination = @termination, " &
@@ -105,7 +105,7 @@ Public Class frmPilotUpdate
 
                 End Using
 
-            End Using
+
 
             MessageBox.Show("Pilot updated successfully!")
             Me.Close()

@@ -15,11 +15,11 @@ Public Class frmAddAttendant
 
         Try
 
-            Using conn As New SQLiteConnection(connectionString)
 
-                conn.Open()
 
-                Dim strQuery As String = "INSERT INTO TAttendants " &
+
+
+            Dim strQuery As String = "INSERT INTO TAttendants " &
                     "(strFirstName, strLastName, strEmployeeID, " &
                     "dtmDateOfHire, dtmDateOfTermination) " &
                     "VALUES (@first, @last, @employee, @hire, @termination)"
@@ -36,7 +36,7 @@ Public Class frmAddAttendant
 
                 End Using
 
-            End Using
+
 
             MessageBox.Show("Attendant added successfully!")
             Me.Close()

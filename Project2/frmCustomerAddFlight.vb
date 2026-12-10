@@ -10,11 +10,11 @@ Public Class frmCustomerAddFlight
 
     Private Sub frmCustomerAddFlight_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strQuery As String = "SELECT intFlightID, strFlightNumber || ' - ' || dtmFlightDate AS strFlight FROM TFlights"
+
+
+        Dim strQuery As String = "SELECT intFlightID, strFlightNumber || ' - ' || dtmFlightDate AS strFlight FROM TFlights"
 
             Using command As New SQLiteCommand(strQuery, conn)
 
@@ -30,7 +30,7 @@ Public Class frmCustomerAddFlight
 
             End Using
 
-        End Using
+
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
@@ -44,11 +44,11 @@ Public Class frmCustomerAddFlight
 
         Try
 
-            Using conn As New SQLiteConnection(connectionString)
 
-                conn.Open()
 
-                Dim strQuery As String = "INSERT INTO TFlightPassengers " &
+
+
+            Dim strQuery As String = "INSERT INTO TFlightPassengers " &
                     "(intFlightID, intPassengerID, strSeat) " &
                     "VALUES (@flight, @passenger, @seat)"
 
@@ -62,7 +62,7 @@ Public Class frmCustomerAddFlight
 
                 End Using
 
-            End Using
+
 
             MessageBox.Show("Flight added successfully!")
             Me.Close()

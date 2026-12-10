@@ -2,11 +2,11 @@
 Public Class frmAddPilot
     Private Sub frmAddPilot_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strQuery As String = "SELECT intPilotRoleID, strPilotRole FROM TPilotRoles"
+
+
+        Dim strQuery As String = "SELECT intPilotRoleID, strPilotRole FROM TPilotRoles"
 
             Using command As New SQLiteCommand(strQuery, conn)
 
@@ -22,7 +22,7 @@ Public Class frmAddPilot
 
             End Using
 
-        End Using
+
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
@@ -41,11 +41,11 @@ Public Class frmAddPilot
 
         Try
 
-            Using conn As New SQLiteConnection(connectionString)
 
-                conn.Open()
 
-                Dim strQuery As String = "INSERT INTO TPilots " &
+
+
+            Dim strQuery As String = "INSERT INTO TPilots " &
                     "(strFirstName, strLastName, strEmployeeID, dtmDateOfHire, " &
                     "dtmDateOfTermination, dtmDateOfLicense, intPilotRoleID) " &
                     "VALUES (@first, @last, @employee, @hire, @termination, @license, @role)"
@@ -64,7 +64,7 @@ Public Class frmAddPilot
 
                 End Using
 
-            End Using
+
 
             MessageBox.Show("Pilot added successfully!")
             Me.Close()

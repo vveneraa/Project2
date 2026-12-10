@@ -11,11 +11,11 @@ Public Class frmCustomerShowFlights
 
     Private Sub frmCustomerShowFlights_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strQuery As String = "SELECT F.strFlightNumber, F.dtmFlightDate, " &
+
+
+        Dim strQuery As String = "SELECT F.strFlightNumber, F.dtmFlightDate, " &
                 "F.dtmTimeOfDeparture, F.dtmTimeOfLanding, " &
                 "A1.strAirportCode AS strFrom, A2.strAirportCode AS strTo, " &
                 "F.intMilesFlown, FP.strSeat, P.strPlaneNumber " &
@@ -72,7 +72,7 @@ Public Class frmCustomerShowFlights
 
             End Using
 
-        End Using
+
 
     End Sub
 End Class

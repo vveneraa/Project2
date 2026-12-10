@@ -11,11 +11,11 @@ Public Class frmCustomerUpdate
 
     Private Sub frmCustomerUpdate_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strStateQuery As String = "SELECT intStateID, strState FROM TStates"
+
+
+        Dim strStateQuery As String = "SELECT intStateID, strState FROM TStates"
 
             Using command As New SQLiteCommand(strStateQuery, conn)
 
@@ -60,7 +60,7 @@ Public Class frmCustomerUpdate
 
             End Using
 
-        End Using
+
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
@@ -81,11 +81,11 @@ Public Class frmCustomerUpdate
 
         Try
 
-            Using conn As New SQLiteConnection(connectionString)
 
-                conn.Open()
 
-                Dim strQuery As String = "UPDATE TPassengers SET " &
+
+
+            Dim strQuery As String = "UPDATE TPassengers SET " &
                     "strFirstName = @first, strLastName = @last, " &
                     "strAddress = @address, strCity = @city, " &
                     "intStateID = @state, strZip = @zip, " &
@@ -108,7 +108,7 @@ Public Class frmCustomerUpdate
 
                 End Using
 
-            End Using
+
 
             MessageBox.Show("Customer updated successfully!")
             Me.Close()

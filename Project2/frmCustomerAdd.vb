@@ -3,11 +3,11 @@ Public Class frmCustomerAdd
 
     Private Sub frmCustomerAdd_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strQuery As String = "SELECT intStateID, strState FROM TStates"
+
+
+        Dim strQuery As String = "SELECT intStateID, strState FROM TStates"
 
             Using command As New SQLiteCommand(strQuery, conn)
 
@@ -23,7 +23,7 @@ Public Class frmCustomerAdd
 
             End Using
 
-        End Using
+
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
@@ -44,11 +44,11 @@ Public Class frmCustomerAdd
 
         Try
 
-            Using conn As New SQLiteConnection(connectionString)
 
-                conn.Open()
 
-                Dim strKeyQuery As String = "SELECT COALESCE(MAX(intPassengerID), 0) + 1 FROM TPassengers"
+
+
+            Dim strKeyQuery As String = "SELECT COALESCE(MAX(intPassengerID), 0) + 1 FROM TPassengers"
                 Dim intNextPrimaryKey As Integer
 
                 Using command As New SQLiteCommand(strKeyQuery, conn)
@@ -77,7 +77,7 @@ Public Class frmCustomerAdd
 
                 End Using
 
-            End Using
+
 
             MessageBox.Show("Customer added successfully!")
             Me.Close()

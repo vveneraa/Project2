@@ -8,11 +8,11 @@ Public Class frmAttendantSelect
 
     Private Sub LoadAttendants()
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strQuery As String = "SELECT intAttendantID, strFirstName || ' ' || strLastName AS strFullName FROM TAttendants"
+
+
+        Dim strQuery As String = "SELECT intAttendantID, strFirstName || ' ' || strLastName AS strFullName FROM TAttendants"
 
             Using command As New SQLiteCommand(strQuery, conn)
 
@@ -28,7 +28,7 @@ Public Class frmAttendantSelect
 
             End Using
 
-        End Using
+
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click

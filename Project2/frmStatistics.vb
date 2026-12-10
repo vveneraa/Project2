@@ -3,11 +3,11 @@ Public Class frmStatistics
 
     Private Sub frmStatistics_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strCustomerQuery As String = "SELECT COUNT(*) FROM TPassengers"
+
+
+        Dim strCustomerQuery As String = "SELECT COUNT(*) FROM TPassengers"
 
             Using command As New SQLiteCommand(strCustomerQuery, conn)
 
@@ -107,7 +107,7 @@ Public Class frmStatistics
 
             End Using
 
-        End Using
+
 
     End Sub
 End Class

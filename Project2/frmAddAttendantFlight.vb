@@ -2,11 +2,11 @@
 Public Class frmAddAttendantFlight
     Private Sub frmAddAttendantFlight_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        Using conn As New SQLiteConnection(connectionString)
 
-            conn.Open()
 
-            Dim strAttendantQuery As String = "SELECT intAttendantID, strFirstName || ' ' || strLastName AS strFullName FROM TAttendants"
+
+
+        Dim strAttendantQuery As String = "SELECT intAttendantID, strFirstName || ' ' || strLastName AS strFullName FROM TAttendants"
 
             Using command As New SQLiteCommand(strAttendantQuery, conn)
 
@@ -38,7 +38,7 @@ Public Class frmAddAttendantFlight
 
             End Using
 
-        End Using
+
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
@@ -51,11 +51,11 @@ Public Class frmAddAttendantFlight
 
         Try
 
-            Using conn As New SQLiteConnection(connectionString)
 
-                conn.Open()
 
-                Dim strQuery As String = "INSERT INTO TAttendantFlights " &
+
+
+            Dim strQuery As String = "INSERT INTO TAttendantFlights " &
                     "(intAttendantID, intFlightID) VALUES (@attendant, @flight)"
 
                 Using command As New SQLiteCommand(strQuery, conn)
@@ -67,7 +67,7 @@ Public Class frmAddAttendantFlight
 
                 End Using
 
-            End Using
+
 
             MessageBox.Show("Attendant added to flight successfully!")
             Me.Close()
