@@ -12,4 +12,11 @@
         frm.ShowDialog()
 
     End Sub
+
+    Private Sub btnStatistics_Click(sender As Object, e As EventArgs) Handles btnStatistics.Click
+
+        Dim frm As New frmStatistics
+        frm.ShowDialog()
+
+    End Sub
 End Class

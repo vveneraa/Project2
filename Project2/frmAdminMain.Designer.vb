@@ -24,6 +24,7 @@ Partial Class frmAdminMain
     Private Sub InitializeComponent()
         Me.btnManagePilots = New System.Windows.Forms.Button()
         Me.btnManageAttendants = New System.Windows.Forms.Button()
+        Me.btnStatistics = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'btnManagePilots
@@ -44,11 +45,21 @@ Partial Class frmAdminMain
         Me.btnManageAttendants.Text = "Manage Attendants"
         Me.btnManageAttendants.UseVisualStyleBackColor = True
         '
+        'btnStatistics
+        '
+        Me.btnStatistics.Location = New System.Drawing.Point(516, 105)
+        Me.btnStatistics.Name = "btnStatistics"
+        Me.btnStatistics.Size = New System.Drawing.Size(196, 78)
+        Me.btnStatistics.TabIndex = 2
+        Me.btnStatistics.Text = "Statistics"
+        Me.btnStatistics.UseVisualStyleBackColor = True
+        '
         'frmAdminMain
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.Controls.Add(Me.btnStatistics)
         Me.Controls.Add(Me.btnManageAttendants)
         Me.Controls.Add(Me.btnManagePilots)
         Me.Name = "frmAdminMain"
@@ -59,4 +70,5 @@ Partial Class frmAdminMain
 
     Friend WithEvents btnManagePilots As Button
     Friend WithEvents btnManageAttendants As Button
+    Friend WithEvents btnStatistics As Button
 End Class

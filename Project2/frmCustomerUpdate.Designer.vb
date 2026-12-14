@@ -39,6 +39,10 @@ Partial Class frmCustomerUpdate
         Me.Label3 = New System.Windows.Forms.Label()
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label1 = New System.Windows.Forms.Label()
+        Me.txtPassword = New System.Windows.Forms.TextBox()
+        Me.txtLoginID = New System.Windows.Forms.TextBox()
+        Me.Label9 = New System.Windows.Forms.Label()
+        Me.Label10 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'btnSubmit
@@ -180,11 +184,48 @@ Partial Class frmCustomerUpdate
         Me.Label1.TabIndex = 17
         Me.Label1.Text = "First name:"
         '
+        'txtPassword
+        '
+        Me.txtPassword.Location = New System.Drawing.Point(606, 186)
+        Me.txtPassword.Name = "txtPassword"
+        Me.txtPassword.Size = New System.Drawing.Size(192, 22)
+        Me.txtPassword.TabIndex = 37
+        Me.txtPassword.UseSystemPasswordChar = True
+        '
+        'txtLoginID
+        '
+        Me.txtLoginID.Location = New System.Drawing.Point(595, 140)
+        Me.txtLoginID.Name = "txtLoginID"
+        Me.txtLoginID.Size = New System.Drawing.Size(203, 22)
+        Me.txtLoginID.TabIndex = 36
+        '
+        'Label9
+        '
+        Me.Label9.AutoSize = True
+        Me.Label9.Location = New System.Drawing.Point(530, 192)
+        Me.Label9.Name = "Label9"
+        Me.Label9.Size = New System.Drawing.Size(70, 16)
+        Me.Label9.TabIndex = 35
+        Me.Label9.Text = "Password:"
+        '
+        'Label10
+        '
+        Me.Label10.AutoSize = True
+        Me.Label10.Location = New System.Drawing.Point(530, 140)
+        Me.Label10.Name = "Label10"
+        Me.Label10.Size = New System.Drawing.Size(59, 16)
+        Me.Label10.TabIndex = 34
+        Me.Label10.Text = "Login ID:"
+        '
         'frmCustomerUpdate
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.Controls.Add(Me.txtPassword)
+        Me.Controls.Add(Me.txtLoginID)
+        Me.Controls.Add(Me.Label9)
+        Me.Controls.Add(Me.Label10)
         Me.Controls.Add(Me.btnSubmit)
         Me.Controls.Add(Me.cboStates)
         Me.Controls.Add(Me.txtEmail)
@@ -226,4 +267,8 @@ Partial Class frmCustomerUpdate
     Friend WithEvents Label3 As Label
     Friend WithEvents Label2 As Label
     Friend WithEvents Label1 As Label
+    Friend WithEvents txtPassword As TextBox
+    Friend WithEvents txtLoginID As TextBox
+    Friend WithEvents Label9 As Label
+    Friend WithEvents Label10 As Label
 End Class

@@ -38,6 +38,10 @@ Partial Class frmAddPilot
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label9 = New System.Windows.Forms.Label()
         Me.Label1 = New System.Windows.Forms.Label()
+        Me.txtPassword = New System.Windows.Forms.TextBox()
+        Me.txtLoginID = New System.Windows.Forms.TextBox()
+        Me.Label8 = New System.Windows.Forms.Label()
+        Me.Label10 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'btnSubmit
@@ -171,11 +175,48 @@ Partial Class frmAddPilot
         Me.Label1.Size = New System.Drawing.Size(0, 16)
         Me.Label1.TabIndex = 51
         '
+        'txtPassword
+        '
+        Me.txtPassword.Location = New System.Drawing.Point(93, 103)
+        Me.txtPassword.Name = "txtPassword"
+        Me.txtPassword.Size = New System.Drawing.Size(192, 22)
+        Me.txtPassword.TabIndex = 70
+        Me.txtPassword.UseSystemPasswordChar = True
+        '
+        'txtLoginID
+        '
+        Me.txtLoginID.Location = New System.Drawing.Point(82, 57)
+        Me.txtLoginID.Name = "txtLoginID"
+        Me.txtLoginID.Size = New System.Drawing.Size(203, 22)
+        Me.txtLoginID.TabIndex = 69
+        '
+        'Label8
+        '
+        Me.Label8.AutoSize = True
+        Me.Label8.Location = New System.Drawing.Point(17, 109)
+        Me.Label8.Name = "Label8"
+        Me.Label8.Size = New System.Drawing.Size(70, 16)
+        Me.Label8.TabIndex = 68
+        Me.Label8.Text = "Password:"
+        '
+        'Label10
+        '
+        Me.Label10.AutoSize = True
+        Me.Label10.Location = New System.Drawing.Point(17, 57)
+        Me.Label10.Name = "Label10"
+        Me.Label10.Size = New System.Drawing.Size(59, 16)
+        Me.Label10.TabIndex = 67
+        Me.Label10.Text = "Login ID:"
+        '
         'frmAddPilot
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.Controls.Add(Me.txtPassword)
+        Me.Controls.Add(Me.txtLoginID)
+        Me.Controls.Add(Me.Label8)
+        Me.Controls.Add(Me.Label10)
         Me.Controls.Add(Me.btnSubmit)
         Me.Controls.Add(Me.cboPilotRoles)
         Me.Controls.Add(Me.txtDateOfTermination)
@@ -215,4 +256,8 @@ Partial Class frmAddPilot
     Friend WithEvents Label2 As Label
     Friend WithEvents Label9 As Label
     Friend WithEvents Label1 As Label
+    Friend WithEvents txtPassword As TextBox
+    Friend WithEvents txtLoginID As TextBox
+    Friend WithEvents Label8 As Label
+    Friend WithEvents Label10 As Label
 End Class

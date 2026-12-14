@@ -130,12 +130,6 @@
     <Compile Include="frmAttendantMain.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmAttendantSelect.Designer.vb">
-      <DependentUpon>frmAttendantSelect.vb</DependentUpon>
-    </Compile>
-    <Compile Include="frmAttendantSelect.vb">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="frmAttendantShowFlights.Designer.vb">
       <DependentUpon>frmAttendantShowFlights.vb</DependentUpon>
     </Compile>
@@ -166,12 +160,6 @@
     <Compile Include="frmCustomerMain.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmCustomerSelect.Designer.vb">
-      <DependentUpon>frmCustomerSelect.vb</DependentUpon>
-    </Compile>
-    <Compile Include="frmCustomerSelect.vb">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="frmCustomerShowFlights.Designer.vb">
       <DependentUpon>frmCustomerShowFlights.vb</DependentUpon>
     </Compile>
@@ -182,6 +170,12 @@
       <DependentUpon>frmCustomerUpdate.vb</DependentUpon>
     </Compile>
     <Compile Include="frmCustomerUpdate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEmployeeLogin.Designer.vb">
+      <DependentUpon>frmEmployeeLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmEmployeeLogin.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmMain.vb">
@@ -203,16 +197,16 @@
     <Compile Include="frmManagePilots.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmPassengerLogin.Designer.vb">
+      <DependentUpon>frmPassengerLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPassengerLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmPilotMain.Designer.vb">
       <DependentUpon>frmPilotMain.vb</DependentUpon>
     </Compile>
     <Compile Include="frmPilotMain.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="frmPilotSelect.Designer.vb">
-      <DependentUpon>frmPilotSelect.vb</DependentUpon>
-    </Compile>
-    <Compile Include="frmPilotSelect.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmPilotShowFlights.Designer.vb">
@@ -270,9 +264,6 @@
     <EmbeddedResource Include="frmAttendantMain.resx">
       <DependentUpon>frmAttendantMain.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmAttendantSelect.resx">
-      <DependentUpon>frmAttendantSelect.vb</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="frmAttendantShowFlights.resx">
       <DependentUpon>frmAttendantShowFlights.vb</DependentUpon>
     </EmbeddedResource>
@@ -288,14 +279,14 @@
     <EmbeddedResource Include="frmCustomerMain.resx">
       <DependentUpon>frmCustomerMain.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmCustomerSelect.resx">
-      <DependentUpon>frmCustomerSelect.vb</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="frmCustomerShowFlights.resx">
       <DependentUpon>frmCustomerShowFlights.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmCustomerUpdate.resx">
       <DependentUpon>frmCustomerUpdate.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEmployeeLogin.resx">
+      <DependentUpon>frmEmployeeLogin.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmMain.resx">
       <DependentUpon>frmMain.vb</DependentUpon>
@@ -306,11 +297,11 @@
     <EmbeddedResource Include="frmManagePilots.resx">
       <DependentUpon>frmManagePilots.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmPassengerLogin.resx">
+      <DependentUpon>frmPassengerLogin.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmPilotMain.resx">
       <DependentUpon>frmPilotMain.vb</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="frmPilotSelect.resx">
-      <DependentUpon>frmPilotSelect.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmPilotShowFlights.resx">
       <DependentUpon>frmPilotShowFlights.vb</DependentUpon>
