@@ -27,6 +27,11 @@ Partial Class frmCustomerAddFlight
         Me.cboFlights = New System.Windows.Forms.ComboBox()
         Me.Label1 = New System.Windows.Forms.Label()
         Me.Label2 = New System.Windows.Forms.Label()
+        Me.radReservedSeat = New System.Windows.Forms.RadioButton()
+        Me.radDesignatedSeat = New System.Windows.Forms.RadioButton()
+        Me.Label3 = New System.Windows.Forms.Label()
+        Me.nudAge = New System.Windows.Forms.NumericUpDown()
+        CType(Me.nudAge, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'btnSubmit
@@ -72,11 +77,53 @@ Partial Class frmCustomerAddFlight
         Me.Label2.TabIndex = 4
         Me.Label2.Text = "Seats"
         '
+        'radReservedSeat
+        '
+        Me.radReservedSeat.AutoSize = True
+        Me.radReservedSeat.Location = New System.Drawing.Point(46, 162)
+        Me.radReservedSeat.Name = "radReservedSeat"
+        Me.radReservedSeat.Size = New System.Drawing.Size(119, 20)
+        Me.radReservedSeat.TabIndex = 5
+        Me.radReservedSeat.TabStop = True
+        Me.radReservedSeat.Text = "Reserved Seat"
+        Me.radReservedSeat.UseVisualStyleBackColor = True
+        '
+        'radDesignatedSeat
+        '
+        Me.radDesignatedSeat.AutoSize = True
+        Me.radDesignatedSeat.Location = New System.Drawing.Point(46, 203)
+        Me.radDesignatedSeat.Name = "radDesignatedSeat"
+        Me.radDesignatedSeat.Size = New System.Drawing.Size(197, 20)
+        Me.radDesignatedSeat.TabIndex = 6
+        Me.radDesignatedSeat.TabStop = True
+        Me.radDesignatedSeat.Text = "Designated Seat at Check in"
+        Me.radDesignatedSeat.UseVisualStyleBackColor = True
+        '
+        'Label3
+        '
+        Me.Label3.AutoSize = True
+        Me.Label3.Location = New System.Drawing.Point(43, 273)
+        Me.Label3.Name = "Label3"
+        Me.Label3.Size = New System.Drawing.Size(104, 16)
+        Me.Label3.TabIndex = 7
+        Me.Label3.Text = "Passenger Age:"
+        '
+        'nudAge
+        '
+        Me.nudAge.Location = New System.Drawing.Point(153, 271)
+        Me.nudAge.Name = "nudAge"
+        Me.nudAge.Size = New System.Drawing.Size(120, 22)
+        Me.nudAge.TabIndex = 8
+        '
         'frmCustomerAddFlight
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.Controls.Add(Me.nudAge)
+        Me.Controls.Add(Me.Label3)
+        Me.Controls.Add(Me.radDesignatedSeat)
+        Me.Controls.Add(Me.radReservedSeat)
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Label1)
         Me.Controls.Add(Me.cboFlights)
@@ -84,6 +131,7 @@ Partial Class frmCustomerAddFlight
         Me.Controls.Add(Me.btnSubmit)
         Me.Name = "frmCustomerAddFlight"
         Me.Text = "frmCustomerAddFlight"
+        CType(Me.nudAge, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
@@ -94,4 +142,8 @@ Partial Class frmCustomerAddFlight
     Friend WithEvents cboFlights As ComboBox
     Friend WithEvents Label1 As Label
     Friend WithEvents Label2 As Label
+    Friend WithEvents radReservedSeat As RadioButton
+    Friend WithEvents radDesignatedSeat As RadioButton
+    Friend WithEvents Label3 As Label
+    Friend WithEvents nudAge As NumericUpDown
 End Class

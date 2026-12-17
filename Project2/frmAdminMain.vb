@@ -19,4 +19,11 @@
         frm.ShowDialog()
 
     End Sub
+
+    Private Sub btnCreateFlight_Click(sender As Object, e As EventArgs) Handles btnCreateFlight.Click
+
+        Dim frm As New frmAddFlight
+        frm.ShowDialog()
+
+    End Sub
 End Class

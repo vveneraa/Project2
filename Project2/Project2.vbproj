@@ -106,6 +106,12 @@
     <Compile Include="frmAddAttendantFlight.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmAddFlight.Designer.vb">
+      <DependentUpon>frmAddFlight.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddFlight.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmAddPilot.Designer.vb">
       <DependentUpon>frmAddPilot.vb</DependentUpon>
     </Compile>
@@ -251,6 +257,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmAddAttendantFlight.resx">
       <DependentUpon>frmAddAttendantFlight.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAddFlight.resx">
+      <DependentUpon>frmAddFlight.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmAddPilot.resx">
       <DependentUpon>frmAddPilot.vb</DependentUpon>

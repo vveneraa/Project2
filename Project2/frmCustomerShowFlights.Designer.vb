@@ -30,9 +30,9 @@ Partial Class frmCustomerShowFlights
         '
         Me.lstFlights.FormattingEnabled = True
         Me.lstFlights.ItemHeight = 16
-        Me.lstFlights.Location = New System.Drawing.Point(182, 63)
+        Me.lstFlights.Location = New System.Drawing.Point(25, 12)
         Me.lstFlights.Name = "lstFlights"
-        Me.lstFlights.Size = New System.Drawing.Size(413, 148)
+        Me.lstFlights.Size = New System.Drawing.Size(763, 180)
         Me.lstFlights.TabIndex = 0
         '
         'lblTotalMiles
